@@ -6,7 +6,7 @@ To publish new versions, first follow the [setup instructions](http://doc.crates
 
 ### Publishing new versions
 
- 1. Update version number in `Cargo.toml` and `README.md`
+ 1. Update version number in `Cargo.toml`
  2. Finalize `CHANGELOG.md` and move it to a new section under the new release version.
  3. Commit:
 
