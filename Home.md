@@ -19,6 +19,6 @@ This level is less mature, with some open question around allocation and managem
 
 # High Level
 
-Higher level API is currently being prototype in `fluent` crate. This API, named `Localization uses a closure passed to the constructor `generateBundles` which is used to generate and regenerate the iterator over `FluentBundle` objects.
+Higher level API is currently being prototyped in `fluent` crate. This API, named `fluent_fallback::Localization` uses a closure passed to the constructor `generateBundles` which is used to generate and regenerate the iterator over `FluentBundle` objects.
 
 This API allows for dynamic fallbacking over locales, while only loading and paying for the fallbacks when needed. It also retains identity in cases when the bundles and their iterator get to be regenerated (locale selection changes etc.).
